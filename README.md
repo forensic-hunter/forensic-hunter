@@ -8,8 +8,8 @@
 
 | 研究与项目 | 简介 |
 | --- | --- |
-| [键合工程 · Bonding Engineering](https://github.com/zken2022/bonding-engineering) | 探索同一个智能体如何适配不同大模型，并在运行中保持稳定。论文采用 [CC BY 4.0](https://github.com/zken2022/bonding-engineering/blob/main/LICENSE)。 |
-| [图钉 · PinPoint](https://github.com/zken2022/pinpoint) | 结合图像中的视觉线索与 EXIF 元数据，辅助研判拍摄地点。 |
+| [键合工程 · Bonding Engineering](https://github.com/forensic-hunter/bonding-engineering) | 探索同一个智能体如何适配不同大模型，并在运行中保持稳定。论文采用 [CC BY 4.0](https://github.com/forensic-hunter/bonding-engineering/blob/main/LICENSE)。 |
+| [图钉 · PinPoint](https://github.com/forensic-hunter/pinpoint) | 结合图像中的视觉线索与 EXIF 元数据，辅助研判拍摄地点。 |
 
 ## 公众号
 
